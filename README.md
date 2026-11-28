@@ -27,6 +27,20 @@ The analysis will focus on sales performance, customer behaviour, product perfor
 | DAX | Business metrics and analytical calculations |
 | Git/GitHub | Version control and documentation |
 
+## Dashboard Preview
+
+### Executive Overview
+Overview of sales performance, order volume, average order value,
+monthly trends and top-performing product categories and states.
+
+### Customer & Product Analytics
+Customer retention, purchasing behaviour, product portfolio analysis
+and revenue concentration.
+
+### Repeat Customer Analytics
+Repeat customer purchasing frequency, sales contribution,
+customer rankings and product preferences.
+
 ## Dataset
 
 **Source:** Brazilian E-Commerce Public Dataset by Olist.
