@@ -90,6 +90,9 @@ brazilian-market-insights/
 ├── powerbi/
 │   ├── consumer_insights_dashboard.pbix
 ├── screenshots/
+│   ├── consumer_product_analytics.png
+│   ├── executive_overview.png
+│   └── repeat_customer_analytics.png
 ├── docs/
 │   ├── data_exploration.py
 │   ├── key_analysis.py
