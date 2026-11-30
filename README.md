@@ -147,6 +147,14 @@ The project has been completed and documented as a portfolio project.
 - **Customer Retention:** Repeat purchasing activity analysed across monthly customer cohorts.
 - **Profitability:** Not calculated, as product cost and profit data are unavailable in the dataset.
 
+## Analytical Model Design
+
+The analytical schema follows a star schema approach, separating descriptive attributes into dimension tables and transactional data into fact tables.
+
+Dimension tables provide context for analysis, while fact tables store measurable business events. Surrogate keys are used to maintain relationships between the tables and support analytical queries.
+
+This structure supports sales, customer, product, payment and delivery analysis across the Power BI reporting model.
+
 ## Final Deliverable
 
 Completed an end-to-end business intelligence project using PostgreSQL, advanced SQL, dimensional modelling, DAX and Power BI.
