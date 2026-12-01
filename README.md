@@ -89,6 +89,7 @@ brazilian-market-insights/
 │   └── raw_table_creation.sql
 ├── powerbi/
 │   ├── consumer_insights_dashboard.pbix
+│   └── consumer_insights_dashboard.pdf
 ├── screenshots/
 │   ├── consumer_product_analytics.png
 │   ├── executive_overview.png
@@ -96,6 +97,7 @@ brazilian-market-insights/
 ├── docs/
 │   ├── data_exploration.py
 │   ├── key_analysis.py
+│   ├── key_business_insights.md
 │   └── star_schema_design.md
 ├── .gitignore
 └── README.md
