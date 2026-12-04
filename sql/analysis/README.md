@@ -19,3 +19,9 @@ The analysis uses:
 - Ranking and time-series comparisons
 
 All findings should be interpreted within the dataset's historical 2016–2018 period.
+
+## Project Documentation
+
+- [Business Insights](docs/key_analysis_insights.md) — Key findings and business recommendations.
+- [SQL Analysis](sql/analysis/README.md) — Overview of the SQL analysis and techniques used.
+- [Data Model](docs/star_schema_design.md) — Analytical database structure and dimensional model.
