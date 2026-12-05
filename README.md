@@ -1,4 +1,5 @@
 # Brazilian Market Insights — E-Commerce Business Intelligence
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ## Project Overview
 
